@@ -40,8 +40,6 @@ Aplicar conceptos fundamentales de POO mediante ejercicios prácticos relacionad
 
 ## 1️⃣ Implementación de Abstracción de Datos
 
-> **Pendiente.**
-
 Implementación de una clase `CuentaBancaria` que representa una cuenta bancaria y oculta los detalles internos del saldo, permitiendo realizar operaciones mediante métodos públicos.
 
 ### Conceptos aplicados
@@ -62,8 +60,6 @@ ejercicio-1-abstraccion/
 ---
 
 ## 2️⃣ Encapsulación y Control de Acceso
-
-> **Pendiente.**
 
 Implementación de una clase `Empleado` con atributos privados para el nombre y la edad, utilizando mecanismos de acceso controlado y validación de la edad.
 
@@ -137,8 +133,6 @@ ejercicio-4-polimorfismo/
 
 ## 5️⃣ Herencia Multinivel y Sobrescritura de Métodos
 
-> **Pendiente.**
-
 Implementación de una jerarquía de clases formada por `Animal`, `Mamifero` y `Perro`.
 
 `Mamifero` hereda de `Animal` y añade el método `Alimentar()`. Posteriormente, `Perro` hereda de `Mamifero` y sobrescribe el método `HacerSonido()`.
@@ -199,7 +193,7 @@ GUIA1-DRS/
 
 ---
 
-# 👥 Autores
+# 👥 Alumnos
 
 | Integrante         | Carnet      |
 | ------------------ | ----------- |
