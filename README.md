@@ -195,10 +195,10 @@ GUIA1-DRS/
 
 # 👥 Alumnos
 
-| Integrante         | Carnet      |
-| ------------------ | ----------- |
-| **Josué Martínez** | **MF22036** |
-| **José**           |             |
+|                   Integrante                |    Carnet   |
+| --------------------------------------------| ----------- |
+| **Josué Edenilson Martínez Flores**         | **MF22036** |
+| **José Arnoldo Landaverde Gómez**           | **LG22018** |
 
 ---
 
